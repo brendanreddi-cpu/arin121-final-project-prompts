@@ -1,0 +1,41 @@
+# ARIN 121 Final Project: Prompt Development
+
+> **Application name:** _TBD_ (use the same name in this repo and in the Build code repo)
+
+This is the **Prompt Development repository** (Repository 1) for the ARIN 121 final project: an AI application designed with computational thinking, developed and tested as a system prompt in Google AI Studio **Playground**, then turned into an interface with **Build** mode.
+
+## The application
+
+- **What it does:** _TBD: one or two sentences on the task the app helps users complete._
+- **Intended users:** _TBD_
+- **A successful session produces:** _TBD_
+
+## Files in this repository
+
+| File | Purpose |
+|------|---------|
+| [`system-prompt-initial.md`](system-prompt-initial.md) | First system prompt, written from the Application Design, before any testing |
+| [`system-prompt-cycle-1.md`](system-prompt-cycle-1.md) | Full system prompt after Playground development cycle 1 |
+| [`system-prompt-cycle-2.md`](system-prompt-cycle-2.md) | Full system prompt after cycle 2 |
+| [`system-prompt-cycle-3.md`](system-prompt-cycle-3.md) | Full system prompt after cycle 3 |
+| [`system-prompt-cycle-4.md`](system-prompt-cycle-4.md) | Full system prompt after cycle 4 (final tested prompt) |
+| [`build-prompt.md`](build-prompt.md) | Main prompt used in Google AI Studio Build to create the interface |
+| [`test-cases.md`](test-cases.md) | Test inputs reused across cycles: a normal request, missing or unclear information, and an edge case |
+
+Each `system-prompt-*.md` file holds the **complete** prompt at that stage, not just the changes. The project workbook explains the tests, observations, prompt changes and decisions behind each version.
+
+## Links
+
+- **Published Build app:** _TBD (or see the "Build Publishing Restriction" section of the workbook if publishing needs payment)_
+- **Build application code repository:** _TBD (created from Google AI Studio Build → Settings → GitHub)_
+
+## Model and run settings
+
+Recorded once here; changes are noted per cycle in the workbook.
+
+- **Model:** _TBD_
+- **Temperature / other settings:** _TBD_
+
+---
+
+_No passwords, API keys or private user information go in this repository._

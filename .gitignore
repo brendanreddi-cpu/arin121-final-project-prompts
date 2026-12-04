@@ -1,0 +1,17 @@
+# Course handouts and working documents stay local (instructor material; the repo is public)
+*.pdf
+*.docx
+*.pptx
+~$*
+
+# Secrets
+.env
+.env.*
+*.key
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
