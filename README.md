@@ -1,14 +1,15 @@
-# ARIN 121 Final Project: Prompt Development
+# Piano Practice Coach: Prompt Development
 
-> **Application name:** _TBD_ (use the same name in this repo and in the Build code repo)
+> **Application name:** Piano Practice Coach
 
 This is the **Prompt Development repository** (Repository 1) for the ARIN 121 final project: an AI application designed with computational thinking, developed and tested as a system prompt in Google AI Studio **Playground**, then turned into an interface with **Build** mode.
 
 ## The application
 
-- **What it does:** _TBD: one or two sentences on the task the app helps users complete._
-- **Intended users:** _TBD_
-- **A successful session produces:** _TBD_
+- **What it does:** turns a pianist's piece, trouble spots and available time into a timed practice plan with a goal for each block. After the student practises and reports how each block went, it adapts the next plan.
+- **Intended users:** intermediate to advanced piano students (about RCM Level 5–10, or adults at a similar level) who practise alone between lessons.
+- **A successful session produces:** a diagnosis of each trouble spot, a session plan that fits the time available (with bars, method, metronome tempo and goal for each block), and a review that sets the focus for next time.
+- **What it can't do:** it cannot hear the student play. It works from the student's description, defers to their teacher, and stops the plan if the student reports pain.
 
 ## Files in this repository
 
