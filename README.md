@@ -34,8 +34,11 @@ Each `system-prompt-*.md` file holds the **complete** prompt at that stage, not 
 
 Recorded once here; changes are noted per cycle in the workbook.
 
-- **Model:** _TBD_
-- **Temperature / other settings:** _TBD_
+- **Model:** Gemini 4 Hydrogen (`gemini-4-hydrogen`) in Google AI Studio Playground
+- **Thinking level:** High
+- **Grounding with Google Search:** off (the coach works only from what the student tells it)
+- **Temperature / other settings:** defaults
+- **Test piece:** Liszt's *La Campanella* (above the RCM 5–10 design range, so it also stress-tests an advanced piece), plus Bach's Invention No. 8 as an in-range regression check
 
 ---
 
