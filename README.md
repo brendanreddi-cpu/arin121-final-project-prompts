@@ -27,8 +27,8 @@ Each `system-prompt-*.md` file holds the **complete** prompt at that stage, not 
 
 ## Links
 
-- **Published Build app:** _TBD (or see the "Build Publishing Restriction" section of the workbook if publishing needs payment)_
-- **Build application code repository:** _TBD (created from Google AI Studio Build → Settings → GitHub)_
+- **Published Build app:** https://piano-practice-coach-785542703061.us-east1.run.app/
+- **Build application code repository:** https://github.com/dan-opse/arin121-piano-practice-coach-app
 
 ## Model and run settings
 
